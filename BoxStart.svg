@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 220" width="700" height="220">
   <style>
-    .bg { fill: #002f21; stroke: #021f0a; stroke-width: 2;}
-    .title { fill: #33d92b; font: bold 24px monospace; }
-    .line { fill: #2fb5cc; font: 18px monospace; }
+    .bg { fill: #fafdee; stroke: #4c3954; stroke-width: 2;}
+    .title { fill: #8608d4; font: bold 24px monospace; }
+    .line { fill: #802383; font: 18px monospace; }
     .scand {
-      fill: #319942;
+      fill: #63dcf1;
       opacity: 0.16;
       animation: direita 4s linear infinite;
     }
     .scane {
-      fill: #357b91; 
+      fill: #fab8fb; 
       opacity: 0.16;
       animation: esquerda 4s linear infinite;
     }
@@ -24,7 +24,7 @@
   </style>
 
   <rect class="bg" x="1" y="1" width="698" height="218" rx="10" />
-  <text class="title" x="220" y="48">Seja Bem-Vindo(a)!</text>
+  <text class="title" x="200" y="48">Seja Muito Bem-Vindo(a)!</text>
   <text class="line" x="24" y="90">Perfil: BeatrizMChaves</text>
   <text class="line" x="24" y="124">Foco Atual: Estudos de Python, Html/Css e SVG</text>
   <text class="line" x="24" y="160">Projeto em Evolução: Print Math</text>
