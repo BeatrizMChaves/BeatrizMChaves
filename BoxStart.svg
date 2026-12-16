@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 220" width="700" height="220">
   <style>
-    .bg { fill: #fafdee; stroke: #4c3954; stroke-width: 2;}
+    .bg { fill: #fafdee; stroke: #e4bff5; stroke-width: 2;}
     .title { fill: #8608d4; font: bold 24px monospace; }
     .line { fill: #802383; font: 18px monospace; }
     .scand {
